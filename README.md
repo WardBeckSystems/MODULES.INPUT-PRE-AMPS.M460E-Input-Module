@@ -14,6 +14,8 @@ Ward-Beck Systems M460E, 1974|7. Wiki page: [M460E on WBSps.ca](https://wardbeck
 
 **On the WBSps forum (2006|39 - 2014|47):** [4 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [12 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
